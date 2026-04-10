@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Datasets and Models
+# Note: .gitignore does not support size-based filtering; ignoring all .pkl files by default.
+*.csv
+*.pkl
+
+# OS generated files
+.DS_Store
+
+# IDEs
+.vscode/
